@@ -9,6 +9,10 @@
 
 <div align="center">
   <h2>🌟 Live Demo: <a href="https://ai-chatting-one.vercel.app/" target="_blank">AI Chatting App</a> 🌟</h2>
+  <p>Click the preview image below to open the live demo.</p>
+  <a href="https://ai-chatting-one.vercel.app/" target="_blank">
+    <img src="image/AI%20Business%20Mentor%20Chat.png" alt="AI Business Mentor Chat Live Demo Preview" width="900" />
+  </a>
 </div>
 
 ## 📖 Overview
